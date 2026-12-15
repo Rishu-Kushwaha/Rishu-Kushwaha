@@ -6,7 +6,7 @@
 <!-- Animated Typing Effect -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Rishu+Kushwaha+%F0%9F%91%8B;Frontend+Web+Developer+%F0%9F%92%BB;I+Build+Interactive+Websites+%26+Mini+Games+%F0%9F%8E%AE;Turning+Creative+Ideas+into+Code+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Rishu+Kushwaha+%F0%9F%91%8B;Aspiring+Front-End+Web+Developer+%F0%9F%92%BB;Turning+Creative+Ideas+into+Code+%E2%9C%A8" alt="Typing SVG" />
   </a>
 </div>
 
@@ -16,8 +16,8 @@
 <img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
 ### 👨‍💻 About Me
-- 🔭 I specialize purely in **Frontend Development** — crafting clean, responsive, and interactive user interfaces.
-- 🎮 Passionate about building browser-based **Mini Games** and fun web experiences.
+- 🔭 Specialized in **Front-End Web Development** — crafting clean, responsive, and interactive user interfaces.
+- 🎮 Passionate about building browser-based **Mini Games** , fun web experiences and interactive websites.
 - 🎨 Love experimenting with CSS animations, JavaScript logic, and smooth UI/UX.
 - ⚡ Fun fact: *If you can imagine the UI, I can build it on the frontend!*
 
@@ -25,7 +25,7 @@
 
 ---
 
-### 🛠️ Frontend & Game Dev Tech Stack
+### 🛠️ Tools & Technology
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
 </div>
