@@ -6,7 +6,7 @@
 <!-- Animated Typing Effect -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Rishu+Kushwaha+%F0%9F%91%8B;Aspiring+Front-End+Web+Developer+%F0%9F%92%BB;Turning+Creative+Ideas+into+Code+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Rishu+Kushwaha+%F0%9F%91%8B;Aspiring+Front-End+Web+Developer+%F0%9F%92%BB;Turning+Creative+Ideas+into+Reality+%E2%9C%A8" alt="Typing SVG" />
   </a>
 </div>
 
